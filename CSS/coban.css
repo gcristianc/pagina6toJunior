@@ -1,0 +1,81 @@
+body{
+          background: url("../Imagenes/fondoguatemala.jpg");
+          background-repeat: no-repeat;
+          background-position: center;
+          background-attachment: fixed;
+          background-size: cover;
+        
+}
+a{
+    font-size: 25 px;
+    text-decoration: none;
+    margin: 10px;
+    background: #0c6d20;
+    padding: 5px;
+    display: inline-block;
+    color: #040404;
+
+}
+a:hover{
+    box-shadow: 8px 8px 8px rgba(38, 140, 243, 0.695);
+    background: rgba(38, 26, 113, 0.879);
+    color: #000b40;
+
+}
+a:active{
+     box-shadow: none;
+     background: rgba(53, 103, 116, 0.773);
+     color: #6c1919;
+}
+div{
+    width: 75%;
+    background: #1fc82d9c;
+    margin: 25px;
+    padding: 15px;
+    border: 5px solid #040404;
+}
+h1{
+
+color: rgb(17, 14, 171);
+text-align: center;    
+font-size: 45px;
+font-family: Arial;
+
+}
+
+h2{
+
+color: rgb(14, 148, 205);
+text-align: left;    
+font-size: 35px;
+font-family: Arial;
+
+}
+
+
+h3{
+
+color: rgb(8, 20, 154);
+text-align: left;    
+font-size: 25px;
+font-family: Arial;
+
+}
+p{
+ width: 100%;
+color: rgb(5, 5, 5);
+text-align: justify;
+font-size: 18px;
+font-family: Arial;
+background: rgba(18, 74, 1, 0.674);
+
+}
+ img{
+width: 350px;
+height: 250;
+margin: 35px;
+align-items: center;
+border-radius: 50px;
+border: 25px double #070707;
+
+}
